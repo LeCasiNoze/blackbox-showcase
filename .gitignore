@@ -1,0 +1,38 @@
+# Ce dépôt est une vitrine : il ne doit contenir que de la documentation.
+# Ces règles empêchent tout ajout accidentel de code, secrets ou données.
+
+# Secrets / environnement
+.env
+.env.*
+
+# Bases de données locales
+*.sqlite
+*.sqlite3
+*.db
+data/
+
+# Logs
+*.log
+logs/
+
+# Dépendances
+node_modules/
+
+# Fichiers temporaires / captures non validées
+tmp/
+temp/
+*.tmp
+docs/screenshots/_wip/
+
+# Captures brutes et documents internes (jamais publiés)
+# NB : chemins ancrés à la racine pour NE PAS ignorer docs/screenshots/ (captures validées).
+/screenshots/
+/_incoming-screenshots/
+docs/screenshots/unused/
+SCREENSHOT_PROCESSING_REPORT.md
+
+# OS / éditeur
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
